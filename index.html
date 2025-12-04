@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokedex</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Pokedex</h1>
+  </header>
+
+  <main>
+    <section id="pokemon-grid" class="grid"></section>
+
+    <button id="load-more" class="btn">Load More</button>
+  </main>
+
+  <!-- Detail Modal -->
+  <div id="pokemon-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-modal" class="close-btn">X</button>
+      <img id="detail-img" src="" alt="" />
+      <h2 id="detail-name"></h2>
+      <p><strong>Types:</strong> <span id="detail-types"></span></p>
+      <p><strong>Abilities:</strong> <span id="detail-abilities"></span></p>
+      <button id="catch-btn" class="btn"></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
